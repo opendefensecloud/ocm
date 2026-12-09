@@ -53,6 +53,11 @@ The chart removed the top-level `image.repository` / `image.tag` keys after
 0.4.0. Set `controller.image.*` and `webhook.image.*` instead — overrides of
 the old keys are **silently ignored**.
 
+Starting with 0.5.3, the controller supports only kcp 0.33.x, version 0.33.6
+or later. Upgrade kcp before you upgrade the component. Earlier releases are
+affected by kcp security advisories that were fixed only in 0.33.6; see the
+upstream [compatibility matrix](https://github.com/opendefensecloud/dependency-controller/blob/main/docs/compatibility.md).
+
 Both configs leave `webhook.tls` unset:
 
 - **Minimal** needs `webhook.tls.existingSecret` pointing at a Secret with
