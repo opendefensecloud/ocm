@@ -15,11 +15,11 @@ components:
       # Helm Chart
       - name: krop-controller-chart
         type: helmChart
-        version: "0.1.5"
+        version: "0.1.10"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/charts/krop-controller:0.1.5@sha256:f27c8cc5539a544746de0f43d2f6616b0e85748656a1e13e23402751052f580f
+          imageReference: ghcr.io/opendefensecloud/charts/krop-controller:0.1.10@sha256:618d0378ce186e6c489ac79f86add05a5a6ae8a3f31ef2ff81e31e7175d2eaac
       # Values template, rendered by ocm-kit: the label links it to the chart,
       # and the image reference it emits is the localized one after transfer.
       - name: krop-controller-chart-values-template
@@ -34,11 +34,11 @@ components:
       # Controller Image. 
       - name: krop-controller-image
         type: ociImage
-        version: "0.1.5"
+        version: "0.1.10"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/krop-controller:0.1.5@sha256:cb78ee74cbe89c89091d4c228644a7119a7438c3fdf00b127d99615d367fcebf
+          imageReference: ghcr.io/opendefensecloud/krop-controller:0.1.10@sha256:e5db697ac8e5320d880227f131fb4b57c76152ac9a880ce185fd347367a0dcd1
       # SBOMs: CycloneDX per image and platform, published by the upstream
       # release. The label links each to its image and is covered by the
       # signature, and it takes precedence over the BuildKit attestation in the
