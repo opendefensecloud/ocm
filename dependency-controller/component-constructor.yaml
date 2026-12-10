@@ -17,11 +17,11 @@ components:
       # Helm Chart
       - name: dependency-controller-chart
         type: helmChart
-        version: "0.5.3"
+        version: "0.5.4"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/charts/dependency-controller:0.5.3@sha256:c25c7f17181c184dc6ab260a459af40146473a137bdb7347f1ba5a71cff19e0a
+          imageReference: ghcr.io/opendefensecloud/charts/dependency-controller:0.5.4@sha256:d5dcde3e82963183b976900b8bcc44cb8ca9ba51650af6d347c05189f914ac36
       # Values template, rendered by ocm-kit: the label links it to the chart,
       # and the image references it emits are the localized ones after transfer.
       - name: dependency-controller-chart-values-template
@@ -38,19 +38,19 @@ components:
       # Controller Image
       - name: dependency-controller-image
         type: ociImage
-        version: "0.5.3"
+        version: "0.5.4"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/dependency-controller:0.5.3@sha256:8314f4de17f8516dbbbbf007a58957fc959bef2ffc2a911c09c3f220dcadbbe1
+          imageReference: ghcr.io/opendefensecloud/dependency-controller:0.5.4@sha256:459ce750eaeef5f2ed1f19d729993816d946bd54435d87b7d114284dfaa9cb99
       # Admission Webhook Image
       - name: dependency-webhook-image
         type: ociImage
-        version: "0.5.3"
+        version: "0.5.4"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/dependency-webhook:0.5.3@sha256:50a8846ec2a3b7cc68100e1426bd10f4120d891fd35ce835ff5a26da9b07751c
+          imageReference: ghcr.io/opendefensecloud/dependency-webhook:0.5.4@sha256:3d1012815d863c1851eaf4fbb15d940bfd83a4320975531bee23af3f7f215288
       # SBOMs: CycloneDX per image and platform, published by the upstream
       # release. The label links each to its image and is covered by the
       # signature, and it takes precedence over the BuildKit attestation in the
