@@ -16,11 +16,11 @@ components:
     resources:
       - name: zot-chart
         type: helmChart
-        version: "0.1.116"
+        version: "0.2.0"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/project-zot/helm-charts/zot:0.1.116
+          imageReference: ghcr.io/project-zot/helm-charts/zot:0.2.0
 
       - name: zot-chart-values-template
         type: yaml
@@ -36,16 +36,16 @@ components:
 
       - name: zot-image
         type: ociImage
-        version: v2.1.17
+        version: v2.1.24
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/project-zot/zot:v2.1.17
+          imageReference: ghcr.io/project-zot/zot:v2.1.24
 
       - name: alpine-image
         type: ociImage
-        version: "3.24"
+        version: "3.25"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: docker.io/library/alpine:3.24
+          imageReference: docker.io/library/alpine:3.25
