@@ -32,8 +32,8 @@ components:
 
       - name: nginx-image
         type: ociImage
-        version: "1.28.3"
+        version: "1.30.9"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/linuxserver/nginx:1.28.3@sha256:20cfa1fc5858147b702ab226b637beb19d9373dc909096bdc783693a542101c3
+          imageReference: ghcr.io/linuxserver/nginx:1.30.9@sha256:8811155b7e96f4dfa355e6645f844800fd025e03445fb531a72cabd01a847358
