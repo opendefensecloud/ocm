@@ -17,11 +17,11 @@ components:
       # SolutionArsenal Discovery Helm Chart
       - name: solution-arsenal-discovery-chart
         type: helmChart
-        version: 0.4.0
+        version: 0.5.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/charts/solar-discovery:0.4.0
+          imageReference: ghcr.io/opendefensecloud/charts/solar-discovery:0.5.0
 
       # Helm Values Template for SolutionArsenal Discovery Helm Chart
       - name: helm-values-template
@@ -38,11 +38,11 @@ components:
       # Solar Discovery Container Image
       - name: solution-arsenal-discovery-image
         type: ociImage
-        version: 0.4.0
+        version: 0.5.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/solar-discovery:0.4.0
+          imageReference: ghcr.io/opendefensecloud/solar-discovery:0.5.0
 
       # Minimal Configuration (single instance, scan-only mode)
       - name: solution-arsenal-discovery-minimal-config
