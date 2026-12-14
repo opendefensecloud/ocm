@@ -15,11 +15,11 @@ components:
       # SolAr Agent Helm Chart
       - name: solar-agent-chart
         type: helmChart
-        version: 0.4.0
+        version: 0.5.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/charts/solar-agent:0.4.0@sha256:fbdbff3ae8fa09d8147b95df83b520da0afe1566ec82670ed8c0f77c90e805bb
+          imageReference: ghcr.io/opendefensecloud/charts/solar-agent:0.5.0@sha256:6bf610056ac5017993e5d7d004f81debb893bf7d21afd89b22848c546262b312
 
       # Helm Values Template for the SolAr Agent Helm Chart
       - name: helm-values-template
@@ -36,8 +36,8 @@ components:
       # SolAr Agent Container Image
       - name: solar-agent-image
         type: ociImage
-        version: 0.4.0
+        version: 0.5.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/solar-agent:0.4.0@sha256:0a97772c61eeb9493be74a8bbe2c1fa01aa2076f23cf4c1670453c09e87a5684
+          imageReference: ghcr.io/opendefensecloud/solar-agent:0.5.0@sha256:e8a8af81c252833bded5b5fa3b2a2cfd61cd3ee0ecd53abde2445b153301e52c
