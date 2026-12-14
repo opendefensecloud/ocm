@@ -17,11 +17,11 @@ components:
       # SolutionArsenal Helm Chart
       - name: solution-arsenal-chart
         type: helmChart
-        version: 0.4.0
+        version: 0.5.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/charts/solar:0.4.0
+          imageReference: ghcr.io/opendefensecloud/charts/solar:0.5.0
 
       # Helm Values Template for SolutionArsenal Helm Chart
       - name: solution-arsenal-helm-values-template
@@ -38,47 +38,47 @@ components:
       # API Server Container Image
       - name: solution-arsenal-apiserver-image
         type: ociImage
-        version: 0.4.0
+        version: 0.5.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/solar-apiserver:0.4.0
+          imageReference: ghcr.io/opendefensecloud/solar-apiserver:0.5.0
 
       # Controller Manager Container Image
       - name: solution-arsenal-controller-manager-image
         type: ociImage
-        version: 0.4.0
+        version: 0.5.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/solar-controller-manager:0.4.0
+          imageReference: ghcr.io/opendefensecloud/solar-controller-manager:0.5.0
 
       # Renderer Container Image
       - name: solution-arsenal-renderer-image
         type: ociImage
-        version: 0.4.0
+        version: 0.5.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/solar-renderer:0.4.0
+          imageReference: ghcr.io/opendefensecloud/solar-renderer:0.5.0
 
       # Web UI (BFF + React SPA) Container Image
       - name: solution-arsenal-ui-image
         type: ociImage
-        version: 0.4.0
+        version: 0.5.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/solar-ui:0.4.0
+          imageReference: ghcr.io/opendefensecloud/solar-ui:0.5.0
 
       # etcd Container Image
       - name: etcd-image
         type: ociImage
-        version: v3.6.11
+        version: v3.7.4
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: quay.io/coreos/etcd:v3.6.11
+          imageReference: quay.io/coreos/etcd:v3.7.4
 
       # Minimal Configuration (single instance, development)
       - name: solution-arsenal-minimal-config
