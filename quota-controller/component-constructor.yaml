@@ -17,11 +17,11 @@ components:
       # Helm Chart
       - name: quota-controller-chart
         type: helmChart
-        version: "0.1.2"
+        version: "0.1.3"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/charts/quota-controller:0.1.2@sha256:352428770a918591f76082bbfad16c3791ed20648863bf3acb6b1a1507a0f940
+          imageReference: ghcr.io/opendefensecloud/charts/quota-controller:0.1.3@sha256:905c1152e00744988ba77c2d8046e45c79fa25411d73b151f729fb3247ec6d14
       # Values template, rendered by ocm-kit: the label links it to the chart,
       # and the image references it emits are the localized ones after transfer.
       - name: quota-controller-chart-values-template
@@ -37,19 +37,19 @@ components:
       # Controller Image
       - name: quota-controller-image
         type: ociImage
-        version: "0.1.2"
+        version: "0.1.3"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/quota-controller:0.1.2@sha256:1d5b1af940a0a0b02a6ee5a09aa5f982cce3b994213cba3a31af0d8b4314ed74
+          imageReference: ghcr.io/opendefensecloud/quota-controller:0.1.3@sha256:9aa9ad70f39ece8499b9fb0f6e7986d0afc61ceea26ecd212622808983bbd3cf
       # Admission Webhook Image
       - name: quota-webhook-image
         type: ociImage
-        version: "0.1.2"
+        version: "0.1.3"
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/quota-webhook:0.1.2@sha256:612bf0f589e231b1c23547d3e2c09e321502891342cd3084f1234c5b85a43c48
+          imageReference: ghcr.io/opendefensecloud/quota-webhook:0.1.3@sha256:b0395253bd4fb6dea4a509043595074c6a661079482714eed45e11304f5bc397
       # SBOMs: CycloneDX per image and platform, published by the upstream
       # release. The label links each to its image and is covered by the
       # signature, and it takes precedence over the BuildKit attestation in the
