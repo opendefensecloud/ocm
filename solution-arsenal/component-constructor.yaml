@@ -74,11 +74,11 @@ components:
       # etcd Container Image
       - name: etcd-image
         type: ociImage
-        version: v3.7.4
+        version: v3.7.5
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: quay.io/coreos/etcd:v3.7.4
+          imageReference: quay.io/coreos/etcd:v3.7.5
 
       # Minimal Configuration (single instance, development)
       - name: solution-arsenal-minimal-config
