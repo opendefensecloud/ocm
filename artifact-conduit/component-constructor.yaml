@@ -17,11 +17,11 @@ components:
       # Artifact Conduit (ARC) Helm Chart
       - name: arc-chart
         type: helmChart
-        version: v0.3.2
+        version: v0.4.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/charts/arc:v0.3.2
+          imageReference: ghcr.io/opendefensecloud/charts/arc:v0.4.0
 
       - name: arc-chart-values-template
         type: yaml
@@ -38,29 +38,29 @@ components:
       # API Server Container Image
       - name: arc-apiserver-image
         type: ociImage
-        version: 0.3.2
+        version: 0.4.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/arc-apiserver:0.3.2
+          imageReference: ghcr.io/opendefensecloud/arc-apiserver:0.4.0
 
       # Controller Manager Container Image
       - name: arc-controller-manager-image
         type: ociImage
-        version: 0.3.2
+        version: 0.4.0
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: ghcr.io/opendefensecloud/arc-controller-manager:0.3.2
+          imageReference: ghcr.io/opendefensecloud/arc-controller-manager:0.4.0
 
       # etcd Container Image
       - name: etcd-image
         type: ociImage
-        version: v3.6.11
+        version: v3.7.5
         relation: external
         access:
           type: OCIImage/v1
-          imageReference: quay.io/coreos/etcd:v3.6.11
+          imageReference: quay.io/coreos/etcd:v3.7.5
 
       # Minimal Configuration (Single instance, development)
       - name: arc-minimal-config
